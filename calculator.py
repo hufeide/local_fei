@@ -7,3 +7,9 @@ def subtract(a, b):
 
 def multiply(a,b):
     return a*b
+    if b > a:
+        raise ValueError(
+            "result cannot be negative"        )
+
+    return a-b
+
